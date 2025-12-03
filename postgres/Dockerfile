@@ -1,0 +1,7 @@
+FROM postgres:15-alpine
+
+ENV POSTGRES_USER=drxwdev
+ENV POSTGRES_PASSWORD=drxw
+ENV POSTGRES_DB=agenda
+
+EXPOSE 5432
